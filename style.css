@@ -52,9 +52,11 @@ a:hover{text-decoration-color:var(--accent)}
 .rail{display:none;font-family:var(--sans)}
 @media(min-width:62rem){.rail{display:block;position:sticky;top:2.5rem}}
 .rail img{width:100%;height:auto;border-radius:5px;box-shadow:var(--shadow);display:block;margin:0 0 1rem}
-.listen{display:block;margin:0 0 .5rem;font:600 .8rem/1 var(--sans);color:var(--accent);text-decoration:none;
-  border:1px solid var(--accent);border-radius:5px;padding:.6rem .8rem;text-align:center}
-.listen:hover{background:var(--accent);color:var(--bg)}
+.listen{display:flex;gap:.6rem;margin:0 0 .3rem}
+.svc{display:inline-flex;width:2.75rem;height:2.75rem;align-items:center;justify-content:center;border-radius:50%;
+  border:1px solid var(--rule);background:var(--surface);color:var(--fg);transition:transform .12s,border-color .12s}
+.svc:hover{transform:translateY(-1px);border-color:var(--accent)}
+.svc svg{width:1.6rem;height:1.6rem;display:block}
 .rail dl{margin:1.2rem 0 0;padding-top:.6rem;border-top:1px solid var(--rule);font-size:.86rem;line-height:1.5}
 .rail dt{color:var(--faint);font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;margin:.7rem 0 .1rem}
 .rail dd{margin:0}
