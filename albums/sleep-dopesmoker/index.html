@@ -70,5 +70,9 @@ Cover art belongs to its owners.</p><p><a href="../../">All albums</a></p></foot
       .then(function(d){if(d&&typeof d.count==='number')paint(d.count);}).catch(function(){});
   });});
 })();</script>
+<script>(function(){try{
+  fetch('https://book-notes-reactions.dilettante77.workers.dev/hit',{method:'POST',headers:{'content-type':'application/json'},
+    body:JSON.stringify({site:'album-notes'}),keepalive:true}).catch(function(){});
+}catch(e){}})();</script>
 </body>
 </html>

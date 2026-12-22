@@ -64,5 +64,9 @@ cover art belongs to its owners.</p></footer>
           if(n>0){var el=card.querySelector('.likes');el.textContent='♥ '+n;el.hidden=false;}});})
       .catch(function(){});}
 })();</script>
+<script>(function(){try{
+  fetch('https://book-notes-reactions.dilettante77.workers.dev/hit',{method:'POST',headers:{'content-type':'application/json'},
+    body:JSON.stringify({site:'album-notes'}),keepalive:true}).catch(function(){});
+}catch(e){}})();</script>
 </body>
 </html>
