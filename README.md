@@ -1,4 +1,4 @@
-# Album Notes
+# Crossfade - Album Notes
 
 Notes on every album in one listener's library.
 
