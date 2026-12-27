@@ -68,6 +68,50 @@ a:hover{text-decoration-color:var(--accent)}
 .ncard .likes{font-size:.72rem;color:var(--accent);margin-top:.3rem}
 @media(prefers-reduced-motion:reduce){.newrow{scroll-behavior:auto}}
 
+/* albums of the week: the home page teaser */
+.weekcard{border:1px solid var(--rule);border-left:3px solid var(--accent);border-radius:7px;
+  background:var(--surface);padding:1.1rem 1.3rem 1rem;margin:0 0 2.2rem}
+.wc-dates{font:.78rem/1.4 var(--sans);color:var(--faint);margin:.25rem 0 .9rem}
+.wc-pair{display:grid;gap:1rem 2rem;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr))}
+.wc-a{display:block;min-width:0}
+.wc-a b{display:block;font:600 1.05rem/1.3 var(--serif)}
+.wc-a i{display:block;font:italic 400 .9rem/1.5 var(--serif);color:var(--muted);margin-top:.3rem}
+.wc-a>:not(b):not(i){font:.8rem/1.5 var(--sans);color:var(--faint)}
+.wc-more{margin:1rem 0 0;font:.85rem/1.5 var(--sans)}
+.wc-more a{color:var(--accent);text-decoration:none}
+.wc-more a:hover{text-decoration:underline}
+
+/* albums of the week: the full page */
+.week{max-width:52rem;margin:0 auto;padding:0 1.5rem 5rem}
+.whead{margin:2.5rem 0 2.5rem}
+.whead h1{font:600 clamp(1.7rem,3.6vw,2.5rem)/1.15 var(--serif);margin:.5rem 0 .3rem;letter-spacing:-.015em}
+.wdates{font:.8rem/1.4 var(--sans);color:var(--faint);margin:0 0 1.1rem}
+.wtheme{font-size:1.12rem;line-height:1.65;margin:0;color:var(--fg)}
+.wpair{display:grid;gap:2.5rem;grid-template-columns:minmax(0,1fr)}
+@media(min-width:54rem){.wpair{grid-template-columns:repeat(2,minmax(0,1fr));gap:3rem}}
+.walbum{min-width:0;border-top:2px solid var(--accent);padding-top:1.1rem}
+.walbum h3{font:600 1.3rem/1.25 var(--serif);margin:0}
+.wby{font:600 .95rem/1.4 var(--sans);color:var(--muted);margin:.2rem 0 0}
+.wfacts{font:.78rem/1.5 var(--sans);color:var(--faint);margin:.3rem 0 1rem}
+.whook{font:italic 400 1.05rem/1.6 var(--serif);color:var(--fg);margin:0 0 1.1rem;
+  padding-left:.9rem;border-left:2px solid var(--accent-soft)}
+.walbum p{font-size:1rem;line-height:1.7}
+.walbum h4{font:600 .72rem/1.4 var(--sans);letter-spacing:.11em;text-transform:uppercase;
+  color:var(--faint);margin:1.5rem 0 .5rem}
+.wlist{margin:0;padding-left:1.1rem}
+.wlist li{font-size:.95rem;line-height:1.6;margin:0 0 .4rem}
+.wlinks{font:.82rem/1.6 var(--sans);color:var(--muted);margin-top:1.4rem}
+.wplan,.wbridge,.wpast{margin-top:3rem}
+.wplan h2,.wbridge h2,.wpast h2{font:600 1.25rem/1.3 var(--serif);margin:0 0 1rem}
+.wplan dl{margin:0;display:grid;gap:.1rem}
+.wday{display:grid;grid-template-columns:3.4rem minmax(0,1fr);gap:.8rem;
+  padding:.6rem 0;border-top:1px solid var(--rule)}
+.wday dt{font:600 .78rem/1.7 var(--sans);letter-spacing:.04em;text-transform:uppercase;color:var(--accent)}
+.wday dd{margin:0;font-size:1rem;line-height:1.65}
+.wbridge p{font-size:1.02rem;line-height:1.7;margin:0}
+.wpast ul{margin:0;padding-left:1.1rem}
+.wpast li{font:.9rem/1.6 var(--sans);margin:0 0 .4rem}
+
 /* album page */
 .post{max-width:78rem;margin:0 auto;padding:0 1.5rem 6rem;display:grid;gap:0 4rem;grid-template-columns:minmax(0,1fr);align-items:start}
 @media(min-width:62rem){.post{grid-template-columns:16rem minmax(0,1fr);padding-top:2.5rem}}
