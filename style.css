@@ -46,6 +46,28 @@ a:hover{text-decoration-color:var(--accent)}
 .card .d{font-size:.8rem;line-height:1.45;color:var(--faint);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .card .likes{font-size:.75rem;color:var(--accent);margin-top:.35rem}
 
+/* new this week: one sideways row (.newrow, because .rail is already the
+   album page's sticky sidebar and its display:none would win here), so a 90-album week doesn't push the
+   library off the screen. Sits above the sticky filters, and scrolls away. */
+.fresh{margin:0 0 2.2rem}
+.fresh-sub{font:.85rem/1.5 var(--sans);color:var(--faint);margin:.35rem 0 1rem}
+.newrow{display:grid;grid-auto-flow:column;grid-auto-columns:8.5rem;gap:1.1rem;
+  overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x proximity;
+  padding-bottom:.7rem;scrollbar-width:thin;scrollbar-color:var(--rule) transparent}
+.newrow::-webkit-scrollbar{height:8px}
+.newrow::-webkit-scrollbar-thumb{background:var(--rule);border-radius:4px}
+.ncard{scroll-snap-align:start;display:flex;flex-direction:column;
+  text-decoration:none;font-family:var(--sans);min-width:0}
+.ncard img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:5px;
+  box-shadow:var(--shadow);margin:0 0 .5rem;background:var(--rule)}
+.ncard .t{font:600 .88rem/1.28 var(--serif);display:-webkit-box;-webkit-line-clamp:2;
+  -webkit-box-orient:vertical;overflow:hidden}
+.ncard:hover .t{color:var(--accent)}
+.ncard .a{font-size:.75rem;color:var(--muted);margin:.15rem 0 0;display:-webkit-box;
+  -webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+.ncard .likes{font-size:.72rem;color:var(--accent);margin-top:.3rem}
+@media(prefers-reduced-motion:reduce){.newrow{scroll-behavior:auto}}
+
 /* album page */
 .post{max-width:78rem;margin:0 auto;padding:0 1.5rem 6rem;display:grid;gap:0 4rem;grid-template-columns:minmax(0,1fr);align-items:start}
 @media(min-width:62rem){.post{grid-template-columns:16rem minmax(0,1fr);padding-top:2.5rem}}
