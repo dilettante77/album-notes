@@ -88,7 +88,18 @@ a:hover{text-decoration-color:var(--accent)}
 .whead{margin:2.5rem 0 2.5rem}
 .whead h1{font:600 clamp(1.7rem,3.6vw,2.5rem)/1.15 var(--serif);margin:.5rem 0 .3rem;letter-spacing:-.015em}
 .wdates{font:.8rem/1.4 var(--sans);color:var(--faint);margin:0 0 1.1rem}
-.wtheme{font-size:1.12rem;line-height:1.65;margin:0;color:var(--fg)}
+.wtheme{font-size:1.12rem;line-height:1.65;margin:0 0 2.5rem;color:var(--fg)}
+.wthread{border:1px solid var(--rule);border-left:3px solid var(--accent);border-radius:7px;
+  background:var(--surface);padding:1.1rem 1.3rem;margin:0 0 2rem}
+.wthread h2{font:600 1.4rem/1.25 var(--serif);margin:.3rem 0 .4rem}
+.wthread>p:not(.eyebrow){margin:0 0 .8rem;line-height:1.6;color:var(--muted)}
+.wthread ol{margin:0;padding-left:1.3rem;display:grid;gap:.45rem}
+.wthread li{font:.92rem/1.55 var(--sans);color:var(--faint)}
+.wthread li b{color:var(--muted)}
+.wthread li.now{color:var(--fg)}
+.wthread li.now b{color:var(--accent)}
+.wthread li a{color:var(--accent);text-decoration:none;white-space:nowrap}
+.wc-dates b{color:var(--muted);font-weight:600}
 .wpair{display:grid;gap:2.5rem;grid-template-columns:minmax(0,1fr)}
 @media(min-width:54rem){.wpair{grid-template-columns:repeat(2,minmax(0,1fr));gap:3rem}}
 .walbum{min-width:0;border-top:2px solid var(--accent);padding-top:1.1rem}
